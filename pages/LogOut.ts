@@ -22,7 +22,6 @@ async goto(){
 async logout1()
 {
 await this.openmenu.click();
-await this.page.waitForTimeout(3000);
 await this.logout.click();
 await this.page.waitForTimeout(3000);
 

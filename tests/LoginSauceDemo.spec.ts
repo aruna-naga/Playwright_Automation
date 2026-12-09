@@ -3,7 +3,7 @@ import { LoginPage } from '../pages/LoginPage';
  
  
 test.beforeEach(async({page})=>{
-    const loginpage=new LoginPage(page);
+   const loginpage=new LoginPage(page);
   await loginpage.goto();
   await loginpage.login("standard_user","secret_sauce")
  
